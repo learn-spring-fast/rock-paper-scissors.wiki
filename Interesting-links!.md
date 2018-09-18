@@ -1,0 +1,7 @@
+Is there a little too much [microservices fear mongering](https://www.theserverside.com/opinion/Questioning-the-advocacy-of-EIP-patterns-and-microservices-design) out there?
+
+Some [sample DevOps interview questions](https://www.theserverside.com/video/Tackle-these-10-sample-DevOps-interview-questions-and-answers) and answers
+
+Tough [Jenkins interview questions](https://www.theserverside.com/video/10-tough-Jenkins-interview-questions-for-DevOps-engineers) with answers
+
+Learn these [basic git commands](https://www.theserverside.com/tutorial/Five-basic-Git-commands-every-beginner-needs-to-know)
