@@ -7,11 +7,13 @@
 * Introduction to RESTful APIs
 * Spring Boot Overview
 * Spring MVC Development
+* Spring JDBC
 
 ## Labs
 
 * A simple RESTful API (Lab 4)
 * The Spring Web MVC framework (Lab 5)
+* Working with Spring Data
 
 
 ## Demos
