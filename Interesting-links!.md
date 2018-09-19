@@ -1,3 +1,5 @@
+Here's a [RESTful APIs tutorial](https://www.theserverside.com/video/A-RESTful-APIs-tutorial-Learn-key-web-service-design-principles) for getting web services right
+
 Is there a little too much [microservices fear mongering](https://www.theserverside.com/opinion/Questioning-the-advocacy-of-EIP-patterns-and-microservices-design) out there?
 
 Some [sample DevOps interview questions](https://www.theserverside.com/video/Tackle-these-10-sample-DevOps-interview-questions-and-answers) and answers
