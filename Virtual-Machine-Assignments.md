@@ -1,3 +1,5 @@
+u: wasadmin p: wasadmin
+
 
 PC-218496-INST	Cameron McKenzie
 
