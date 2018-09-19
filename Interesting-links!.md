@@ -1,3 +1,6 @@
+Here's how to create a neat little [Spring Web MVC example](https://www.theserverside.com/tutorial/Spring-MVC-tutorial-How-Spring-Boot-aids-Java-web-development)
+
+
 Here's a [RESTful APIs tutorial](https://www.theserverside.com/video/A-RESTful-APIs-tutorial-Learn-key-web-service-design-principles) for getting web services right
 
 Is there a little too much [microservices fear mongering](https://www.theserverside.com/opinion/Questioning-the-advocacy-of-EIP-patterns-and-microservices-design) out there?
