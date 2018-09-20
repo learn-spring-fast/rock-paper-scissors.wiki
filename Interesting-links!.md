@@ -1,3 +1,7 @@
+Here is the [cloud native landscape](https://cdn-images-1.medium.com/max/1600/1*wzt-mF3yXbhQZru2Tq61Zw.jpeg)
+
+![](https://cdn-images-1.medium.com/max/1600/1*wzt-mF3yXbhQZru2Tq61Zw.jpeg)
+
 Spring is taking a new look at data access with [Spring Data JDBC](https://spring.io/blog/2018/09/17/introducing-spring-data-jdbc)
 
 
