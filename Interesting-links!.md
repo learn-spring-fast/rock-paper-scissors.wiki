@@ -1,3 +1,6 @@
+Spring is taking a new look at data access with [Spring Data JDBC](https://spring.io/blog/2018/09/17/introducing-spring-data-jdbc)
+
+
 Here's how to create a neat little [Spring Web MVC example](https://www.theserverside.com/tutorial/Spring-MVC-tutorial-How-Spring-Boot-aids-Java-web-development)
 
 
