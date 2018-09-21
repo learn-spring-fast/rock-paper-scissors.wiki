@@ -1,3 +1,9 @@
+## Jenkins!
+
+Let's continuously integrate this:
+
+https://github.com/learn-spring-fast/self-contained.git
+
 ## DevOps culture?
 
 What do you think of these articles:
