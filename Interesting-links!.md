@@ -1,3 +1,5 @@
+## application.properties
+
 spring.datasource.url=jdbc:mysql://wasadmin.c1wf0kylvvkg.us-east-2.rds.amazonaws.com/wasadmin
 
 spring.datasource.driver-class-name=com.mysql.jdbc.Driver
@@ -8,7 +10,7 @@ spring.datasource.password=85
 
 spring.thymeleaf.enabled=true
 
-##Score decorations
+## Score decorations
 
 @Entity
 
