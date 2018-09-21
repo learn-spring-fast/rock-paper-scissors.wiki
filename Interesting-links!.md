@@ -20,6 +20,30 @@ spring.thymeleaf.enabled=true
 
 		</dependency>
 
+## More POM Additions!
+
+		<dependency>
+
+			<groupId>mysql</groupId>
+
+			<artifactId>mysql-connector-java</artifactId>
+
+			<scope>runtime</scope>
+
+		</dependency>
+
+		<dependency>
+
+			<groupId>org.hibernate</groupId>
+
+			<artifactId>hibernate-entitymanager</artifactId>
+
+			<version>5.2.10.Final</version>
+
+			<scope>runtime</scope>
+
+		</dependency>
+
 
 ## Score decorations
 
