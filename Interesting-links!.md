@@ -1,3 +1,37 @@
+## WRITE TO THE DB!!!
+
+		String documentId = UUID.randomUUID().toString();
+
+		JsonObject obj = JsonObject.empty()
+
+				.put("clientGesture", "paper")
+
+				.put("serverGesture", "rock")
+
+				.put("result", "win").put("date", new java.util.Date().toString());
+
+		JsonDocument doc = JsonDocument.create(documentId, obj);
+
+		//context.getLogger().log("Doing it!");
+
+		Bucket bucket = getBucket();
+
+		try {
+
+			bucket.insert(doc);
+
+		} catch (Exception e) {
+
+			e.printStackTrace();
+
+			return null;
+
+		}
+
+
+
+
+
 # Couchbase!!!
 
 		<dependency>
