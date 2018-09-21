@@ -8,6 +8,12 @@ spring.datasource.password=85
 
 spring.thymeleaf.enabled=true
 
+Now look at this file:
+
+https://github.com/learn-spring-fast/rock-paper-scissors/blob/master/sample.txt
+
+
+
 ************
 
 	@Autowired
