@@ -1,3 +1,12 @@
+## DevOps culture?
+
+What do you think of these articles:
+
+[The DevOps Culture Myth](https://devopsagenda.techtarget.com/opinion/Be-wary-of-DevOps-evangelists-preaching-a-culture-change)
+
+[Debunking the culture and collaboration myths](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/The-DevOps-encompasses-culture-and-collaboration-myth-destroyed)
+
+
 ## Please fill out an eval or two!
 
 218496-2266 
