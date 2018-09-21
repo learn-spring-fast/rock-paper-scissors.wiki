@@ -11,8 +11,11 @@ spring.thymeleaf.enabled=true
 ##Score decorations
 
 @Entity
+
 @Table(name = "score", schema="wasadmin")
+
 @NamedQuery(query = "select s from Score s", name = "query_find_all_scores")
+
 
 ##Now look at this file:
 
