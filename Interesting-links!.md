@@ -1,3 +1,70 @@
+# Couchbase!!!
+
+		<dependency>
+
+			<groupId>org.springframework.boot</groupId>
+
+			<artifactId>spring-boot-starter-data-couchbase</artifactId>
+
+		</dependency>
+
+		<dependency>
+
+			<groupId>org.springframework.boot</groupId>
+
+			<artifactId>spring-boot-starter-data-rest</artifactId>
+
+		</dependency>
+
+		<dependency>
+
+
+			<groupId>org.springframework.boot</groupId>
+
+			<artifactId>spring-boot-starter-test</artifactId>
+
+			<scope>test</scope>
+
+		</dependency>
+
+## Connection
+
+	static String COUCHBASE_IP = "34.212.100.222";
+
+	static String COUCHBASE_BUCKET = "gs";
+
+## Getting the buckets!
+
+	public static Bucket getBucket() {
+
+		CouchbaseEnvironment env = DefaultCouchbaseEnvironment.builder().build();
+
+		CouchbaseCluster cluster = CouchbaseCluster.create(env, COUCHBASE_IP);
+
+		Bucket bucket = cluster.openBucket(COUCHBASE_BUCKET, "wasadmin");
+
+		return bucket;
+
+	}
+
+
+
+## Writing data!
+
+	public static Bucket getBucket() {
+
+		CouchbaseEnvironment env = DefaultCouchbaseEnvironment.builder().build();
+
+		CouchbaseCluster cluster = CouchbaseCluster.create(env, COUCHBASE_IP);
+
+		Bucket bucket = cluster.openBucket(COUCHBASE_BUCKET, "wasadmin");
+
+		return bucket;
+
+	}
+
+
+
 ## application.properties
 
 spring.datasource.url=jdbc:mysql://wasadmin.c1wf0kylvvkg.us-east-2.rds.amazonaws.com/wasadmin
