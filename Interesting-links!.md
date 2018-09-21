@@ -8,7 +8,13 @@ spring.datasource.password=85
 
 spring.thymeleaf.enabled=true
 
-Now look at this file:
+##Score decorations
+
+@Entity
+@Table(name = "score", schema="wasadmin")
+@NamedQuery(query = "select s from Score s", name = "query_find_all_scores")
+
+##Now look at this file:
 
 https://github.com/learn-spring-fast/rock-paper-scissors/blob/master/sample.txt
 
