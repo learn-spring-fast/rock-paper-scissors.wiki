@@ -1,6 +1,40 @@
+spring.datasource.url=jdbc:mysql://wasadmin.c1wf0kylvvkg.us-east-2.rds.amazonaws.com/wasadmin
+
+spring.datasource.driver-class-name=com.mysql.jdbc.Driver
+
+spring.datasource.username=cameronmcnz
+
+spring.datasource.password=85
+
+spring.thymeleaf.enabled=true
+
+************
+
+	@Autowired
+
+	private ScoreRepository scoreRepository;
+
+	@RequestMapping(value = "/score", method=RequestMethod.GET)
+
+	public Score getScore() {
+
+		System.out.println("Finding Score");
+
+		return scoreRepository.findScore();
+
+	}
+
+
+
+
+
+
+
+
+
 Here is the [cloud native landscape](https://cdn-images-1.medium.com/max/1600/1*wzt-mF3yXbhQZru2Tq61Zw.jpeg)
 
-![](https://cdn-images-1.medium.com/max/1600/1*wzt-mF3yXbhQZru2Tq61Zw.jpeg)
+
 
 Spring is taking a new look at data access with [Spring Data JDBC](https://spring.io/blog/2018/09/17/introducing-spring-data-jdbc)
 
