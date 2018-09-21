@@ -33,7 +33,7 @@
 
 	static String COUCHBASE_BUCKET = "gs";
 
-http://34.212.100.222:9081/ui/index.html
+http://34.212.100.222:8091/ui/index.html
 
 ## Getting the buckets!
 
