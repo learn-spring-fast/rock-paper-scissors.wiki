@@ -10,6 +10,17 @@ spring.datasource.password=85
 
 spring.thymeleaf.enabled=true
 
+## POM ADDITIONS
+
+		<dependency>
+
+			<groupId>org.springframework.boot</groupId>
+
+			<artifactId>spring-boot-starter-data-jpa</artifactId>
+
+		</dependency>
+
+
 ## Score decorations
 
 @Entity
