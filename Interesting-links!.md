@@ -33,6 +33,8 @@
 
 	static String COUCHBASE_BUCKET = "gs";
 
+http://34.212.100.222:9081/ui/index.html
+
 ## Getting the buckets!
 
 	public static Bucket getBucket() {
